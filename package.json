@@ -1,0 +1,26 @@
+{
+  "name": "usagi-test-demo",
+  "version": "1.0.0",
+  "description": "usagi-test demo project showcasing API integration testing with the usagi-test framework.",
+  "author": "Raymond Leung <raycleung@gmail.com> (https://github.com/raymondcleung)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/raymondcleung/usagi-test-demo"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20.4.0"
+  },
+  "main": "index.js",
+  "scripts": {
+    "test": "npx usagi",
+    "test:debug": "npx usagi --debug",
+    "test:ci": "npx usagi --reporter=junit --outputFile=./logs/report.xml",
+    "test:tag": "npx usagi --testNamePattern"
+  },
+  "keywords": [],
+  "devDependencies": {
+    "usagi-test": "^1.0.0"
+  }
+}

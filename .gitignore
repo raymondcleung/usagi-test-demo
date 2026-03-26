@@ -1,0 +1,19 @@
+# Dependencies
+node_modules
+
+# Build Artifacts
+dist
+build
+coverage
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Environment & Secrets (Security Risk)
+.env
+.env.local
+
+# System Files
+.DS_Store
