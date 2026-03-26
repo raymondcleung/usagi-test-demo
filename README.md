@@ -1,6 +1,6 @@
 # Usagi Test Demo
 
-This is a comprehensive showcase project demonstrating the capabilities of the [Usagi Test](https://github.com/yourusername/usagi-test) framework for API integration testing.
+This is a comprehensive showcase project demonstrating the capabilities of the [Usagi Test](https://github.com/raymondcleung/usagi-test) framework for API integration testing.
 
 ## 🚀 Features Demonstrated
 
