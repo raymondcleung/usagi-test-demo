@@ -14,10 +14,10 @@
   },
   "main": "index.js",
   "scripts": {
-    "test": "npx usagi",
-    "test:debug": "npx usagi --debug",
-    "test:ci": "npx usagi --reporter=junit --outputFile=./logs/report.xml",
-    "test:tag": "npx usagi --testNamePattern"
+    "test": "usagi",
+    "test:debug": "usagi --debug",
+    "test:ci": "usagi --reporter=junit --outputFile=./logs/report.xml",
+    "test:tag": "usagi --testNamePattern"
   },
   "keywords": [],
   "devDependencies": {
