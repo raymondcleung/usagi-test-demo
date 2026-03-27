@@ -1,8 +1,14 @@
 # Usagi Test Demo
 
+[![usagi-test npm package](https://img.shields.io/npm/v/usagi-test.svg?label=usagi-test%20framework)](https://www.npmjs.com/package/usagi-test)
+
 This is a comprehensive showcase project demonstrating the capabilities of the [Usagi Test](https://github.com/raymondcleung/usagi-test) framework for API integration testing.
 
 ## 🚀 Features Demonstrated
+
+### Dual Mode Testing
+- **Integration Mode**: Test external APIs over the internet using standard base URLs.
+- **Unit Mode**: Pass Express applications directly into the request builder to test them in-memory without spinning up a live server.
 
 ### Authentication Modes
 - **Bearer Token Authentication**: Secure API calls with JWT tokens
@@ -38,7 +44,7 @@ npm install
 # Run all tests in watch mode
 npm test
 
-# Run tests with debug logging
+# Run tests with debug logging (Shows Usagi Intercept Traces)
 npm run test:debug
 
 # Run tests for CI (with JUnit output)
@@ -57,10 +63,11 @@ npm run test:tag "SMOKE"
 - `mocking-advanced.test.ts` - Complex network interception patterns
 - `relational-data.test.ts` - Testing related API resources
 - `showcase.test.ts` - Comprehensive feature demonstration
+- `user-lifecycle.test.ts` - In-memory Express app testing and complete user lifecycle validation
 
 ## 🔧 Configuration
 
-The `usagi.config.ts` file demonstrates global configuration setup:
+The `usagi.config.ts` file demonstrates global configuration setup. Usagi leverages Vitest's native environment variables to seamlessly inject your Base URL:
 
 ```typescript
 import { defineConfig } from 'usagi-test/config';
@@ -69,10 +76,11 @@ export default defineConfig({
   test: {
     globals: true,
     environment: 'node',
-    include: ['test/**/*.test.ts'],
-  },
-  usagi: {
-    baseUrl: 'https://jsonplaceholder.typicode.com',
+    include: ['test/**/*.test.ts', 'src/**/*.test.ts'],
+    // Let Vitest natively inject the environment variable
+    env: {
+      USAGI_BASE_URL: '[https://jsonplaceholder.typicode.com](https://jsonplaceholder.typicode.com)',
+    }
   }
 });
 ```
@@ -95,7 +103,7 @@ Usagi generates detailed test reports that can be used for CI/CD integration:
 
 ## 📖 Learn More
 
-For detailed documentation and API reference, visit the [Usagi Test Repository](https://github.com/yourusername/usagi-test).
+For detailed documentation and API reference, visit the official [Usagi Test Repository](https://github.com/raymondcleung/usagi-test).
 
 ---
 

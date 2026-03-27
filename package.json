@@ -6,7 +6,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/raymondcleung/usagi-test-demo"
+    "url": "git+https://github.com/raymondcleung/usagi-test-demo.git"
   },
   "type": "module",
   "engines": {
@@ -21,6 +21,6 @@
   },
   "keywords": [],
   "devDependencies": {
-    "usagi-test": "^1.0.2"
+    "usagi-test": "^1.0.3"
   }
 }
