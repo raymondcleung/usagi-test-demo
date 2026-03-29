@@ -21,6 +21,6 @@
   },
   "keywords": [],
   "devDependencies": {
-    "usagi-test": "^1.0.3"
+    "usagi-test": "^1.0.4"
   }
 }
