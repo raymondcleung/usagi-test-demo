@@ -79,7 +79,7 @@ export default defineConfig({
     include: ['test/**/*.test.ts', 'src/**/*.test.ts'],
     // Let Vitest natively inject the environment variable
     env: {
-      USAGI_BASE_URL: '[https://jsonplaceholder.typicode.com](https://jsonplaceholder.typicode.com)',
+      USAGI_BASE_URL: 'https://jsonplaceholder.typicode.com',
     }
   }
 });
